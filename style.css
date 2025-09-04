@@ -1,0 +1,117 @@
+/* 
+* ==================================================
+* RESETS
+* ==================================================
+*/
+
+body, main, header, footer {
+    margin: 0;
+    padding: 0;
+    background-color: var(--branco-off);
+}
+
+* {
+    color: var(--cinza-pedra);
+}
+
+/* 
+* ==================================================
+* CORES
+* ==================================================
+*/
+
+
+:root {
+    
+    --verde-pastel: #a3c2af;     /* 🌿 Verde Pastel — fundos de cards, detalhes de hover, botões secundários */
+    --marrom-claro: #C8A77D;     /* 🌰 Marrom Claro — bordas, sombras, detalhes sutis em cards */
+    --cinza-pedra: #181717;      /* 🖤 Cinza Pedra — textos, títulos principais, ícones e botões de ação */
+    
+    /* Cores de apoio (opcional) */
+    --branco-off: #F9F9F9;       /* ⚪ Branco Off — fundos de página e áreas de texto */
+    --vermelho-fechado: #B33A3A; /* 🔴 Vermelho Fechado — alertas, erros, exclusão */
+}
+
+
+/* 
+* ==================================================
+* TÍTULO DA PAGINA - HEADER
+* ==================================================
+*/
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.titulo-header{
+    font-family: 'Press Start 2P', cursive;
+    font-weight: 900;
+    font-size: 48px;
+}
+
+/* 
+* ==================================================
+* CARD PERSONAGENS (DIV CRIADA NO ARQUIVO SCRIPT.JS)
+* ==================================================
+*/
+
+.card-personagem{
+    border: 2px solid #333;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    background-color: var(--verde-pastel);
+    width: 200px;
+    text-align: center;
+}
+
+.card-personagem img {
+    width: 100px;
+    height: auto;
+    margin-bottom: 10px;
+}
+  
+.card-personagem h3 {
+    font-family: 'Jersey 10', sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    margin: 5px 0;
+}
+  
+.card-personagem p {
+    font-family: 'Jersey 10', sans-serif;
+    
+    font-size: 18px;
+}
+
+
+/* 
+* ==================================================
+* MODAL
+* ==================================================
+*/
+.modal {
+    display: none; 
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+}
+  
+.modal-content {
+    background: var(--azul-pastel);
+    padding: 20px;
+    border-radius: 5px;
+    width: 300px;
+}
+  
+.close {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}

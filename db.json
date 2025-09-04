@@ -1,0 +1,230 @@
+{
+    "personagens": [
+      {
+        "id": 1,
+        "nome": "Abigail",
+        "idade": 16,
+        "profissao": "Aventureira",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/8/88/Abigail.png",
+        "descricao": "Uma jovem energética que adora aventuras e mistérios.",
+        "casavel": true
+      },
+      {
+        "id": 2,
+        "nome": "Alex",
+        "idade": 18,
+        "profissao": "Atleta",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/0/04/Alex.png",
+        "descricao": "Um jovem focado em esportes e musculação.",
+        "casavel": true
+      },
+      {
+        "id": 3,
+        "nome": "Elliott",
+        "idade": 27,
+        "profissao": "Escritor",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/b/bd/Elliott.png",
+        "descricao": "Um escritor solitário que vive em uma cabana à beira-mar.",
+        "casavel": true
+      },
+      {
+        "id": 4,
+        "nome": "Emily",
+        "idade": 24,
+        "profissao": "Designer de Moda",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/2/22/Emily_Blush.png",
+        "descricao": "Criativa e espirituosa, adora costurar e dançar.",
+        "casavel": true
+      },
+      {
+        "id": 5,
+        "nome": "Haley",
+        "idade": 19,
+        "profissao": "Fotógrafa",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/e/e8/Haley_Neutral.png",
+        "descricao": "Vaidosa e apaixonada por fotografia e moda.",
+        "casavel": true
+      },
+      {
+        "id": 6,
+        "nome": "Harvey",
+        "idade": 35,
+        "profissao": "Médico",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/0/01/Harvey_Winter_09.png",
+        "descricao": "Cuida da saúde dos moradores da cidade com dedicação.",
+        "casavel": true
+      },
+      {
+        "id": 7,
+        "nome": "Jas",
+        "idade": 8,
+        "profissao": "Estudante",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/5/52/Jas_Explaining.png",
+        "descricao": "Uma menina tímida que gosta de flores e doces.",
+        "casavel": false
+      },
+      {
+        "id": 8,
+        "nome": "Jodi",
+        "idade": 35,
+        "profissao": "Donas de Casa",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/4/41/Jodi.png",
+        "descricao": "Mãe dedicada e cozinheira talentosa.",
+        "casavel": false
+      },
+      {
+        "id": 9,
+        "nome": "Kent",
+        "idade": 38,
+        "profissao": "Soldado",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/9/99/Kent.png",
+        "descricao": "Retornou da guerra para sua família após um longo tempo.(Pai ausente)",
+        "casavel": false
+      },
+      {
+        "id": 10,
+        "nome": "Krobus",
+        "idade": 1000,
+        "profissao": "Mestre dos Calabouços",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/b/bb/Krobus_Trenchcoat.png",
+        "descricao": "Um monstro amigável que vive nas profundezas da mina.",
+        "casavel": false
+      },
+      {
+        "id": 11,
+        "nome": "Leah",
+        "idade": 34,
+        "profissao": "Artista",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/e/e6/Leah.png",
+        "descricao": "Artista e amante da natureza, mora em uma cabana na floresta.",
+        "casavel": true
+      },
+      {
+        "id": 12,
+        "nome": "Leo",
+        "idade": 12,
+        "profissao": "Ornitólogo",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/1/1d/Leo.png",
+        "descricao": "Criado por aves, adora pássaros e vive em uma ilha remota.",
+        "casavel": false
+      },
+      {
+        "id": 13,
+        "nome": "Lewis",
+        "idade": 60,
+        "profissao": "Prefeito",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/b/bb/Lewis_Happy.png",
+        "descricao": "Prefeito de Pelican Town, sempre preocupado com a comunidade.",
+        "casavel": false
+      },
+      {
+        "id": 14,
+        "nome": "Linus",
+        "idade": 50,
+        "profissao": "Ermitão",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/3/31/Linus.png",
+        "descricao": "Vive isolado na floresta, respeitado por sua sabedoria.",
+        "casavel": false
+      },
+      {
+        "id": 15,
+        "nome": "Marnie",
+        "idade": 45,
+        "profissao": "Vendedora",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/5/52/Marnie.png",
+        "descricao": "Proprietária da loja de animais e tia de Jas.",
+        "casavel": false
+      },
+      {
+        "id": 16,
+        "nome": "Pam",
+        "idade": 55,
+        "profissao": "Motorista de Ônibus",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/9/9f/Pam_Annoyed.png",
+        "descricao": "Motorista do ônibus e mãe de Penny.",
+        "casavel": false
+      },
+      {
+        "id": 17,
+        "nome": "Pierre",
+        "idade": 45,
+        "profissao": "Mercador",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/6/66/Pierre_Happy.png",
+        "descricao": "Proprietário da loja de produtos agrícolas.",
+        "casavel": false
+      },
+      {
+        "id": 18,
+        "nome": "Robin",
+        "idade": 37,
+        "profissao": "Carpinteira",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/1/1b/Robin.png",
+        "descricao": "Carpinteira habilidosa e mãe de Maru e Sebastian.",
+        "casavel": false
+      },
+      {
+        "id": 19,
+        "nome": "Sandy",
+        "idade": 28,
+        "profissao": "Proprietária de Loja",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/4/4e/Sandy.png",
+        "descricao": "Proprietária da loja no deserto, amiga de Sandy.",
+        "casavel": false
+      },
+      {
+        "id": 20,
+        "nome": "Sebastian",
+        "idade": 20,
+        "profissao": "Programador",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/a/a7/Sebastian_Blush.png",
+        "descricao": "Programador introvertido e amante da tecnologia.(Emo da vila)",
+        "casavel": true
+      },
+      {
+        "id": 21,
+        "nome": "Shane",
+        "idade": 29,
+        "profissao": "Funcionário de Loja",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/0/08/Shane_and_Charlie.png",
+        "descricao": "Trabalha na loja de Joja e adora frango frito.",
+        "casavel": true
+      },
+      {
+        "id": 22,
+        "nome": "Vincent",
+        "idade": 7,
+        "profissao": "Estudante",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/f/f1/Vincent.png",
+        "descricao": "Um garoto travesso e curioso.",
+        "casavel": false
+      },
+      {
+        "id": 23,
+        "nome": "Willy",
+        "idade": 60,
+        "profissao": "Pescador",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/0/0c/Willy_Smoking.png",
+        "descricao": "Pescador experiente e proprietário da loja de pesca.",
+        "casavel": false
+      },
+      {
+        "id": 24,
+        "nome": "Wizard",
+        "idade": 60,
+        "profissao": "Mago",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/c/c7/Wizard.png",
+        "descricao": "Mago misterioso que vive em uma torre isolada.",
+        "casavel": false
+      },
+      {
+        "id": 25,
+        "nome": "Morris",
+        "idade": 45,
+        "profissao": "Gerente do Mercado Joja",
+        "imagem": "https://stardewvalleywiki.com/mediawiki/images/0/0e/Morris_Annoyed.png",
+        "descricao": "Gerente do Mercado Joja, uma megacorporação que busca substituir o Centro Comunitário por um armazém.",
+        "casavel": false
+      }
+    ]
+  }
+  

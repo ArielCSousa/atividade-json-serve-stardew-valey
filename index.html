@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="https://stardewvalleywiki.com/mediawiki/images/archive/6/61/20161003092234%21Blue_Chicken.png">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>.: Pixel Valley :.</title>
+</head>
+<body>
+    <header class="header">
+        <h1 class="titulo-header">Personagens do <br> Stardew Valley</h1>
+    </header>
+  <main>
+
+      <label>
+          <input type="checkbox" id="casaveisFiltro"> Mostrar apenas NPCs casáveis
+      </label>
+      
+    <button id="toggleFormBtn">Cadastrar Personagem</button>
+  
+    <div id="lista"></div>
+  </main>
+  
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <form id="personagemForm">
+        <input type="hidden" id="id">
+        <label>Nome: <input type="text" id="nome" required></label><br>
+        <label>Idade: <input type="number" id="idade" required></label><br>
+        <label>Profissão: <input type="text" id="profissao" required></label><br>
+        <label>Imagem: <input type="text" id="imagem" required></label><br>
+        <label>Descrição: <textarea id="descricao" required></textarea></label><br>
+        <label>Casável: <input type="checkbox" id="casavel"></label><br>
+        <button type="submit">Salvar</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
