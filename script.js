@@ -38,10 +38,8 @@ async function carregarPersonagens() {
   personagens.forEach(p => {
     const card = document.createElement("div")
     card.classList.add("card-personagem")
-    card.style.border = "1px solid #000"
-    card.style.padding = "10px"
-    card.style.margin = "10px 0"
-    card.style.borderRadius = "5px"
+    // card.style.border = "1px solid #000"
+    
 
     card.innerHTML = `
       <img src="${p.imagem}" alt="${p.nome}" width="100">

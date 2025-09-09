@@ -15,36 +15,37 @@
     <title>.: Pixel Valley :.</title>
 </head>
 <body>
+  <main>
     <header class="header">
         <h1 class="titulo-header">Personagens do <br> Stardew Valley</h1>
-    </header>
-  <main>
 
-      <label>
+        <label>
           <input type="checkbox" id="casaveisFiltro"> Mostrar apenas NPCs casáveis
       </label>
       
-    <button id="toggleFormBtn">Cadastrar Personagem</button>
+      <button id="toggleFormBtn">Cadastrar Personagem</button>
+    </header>
   
-    <div id="lista"></div>
-  </main>
+    
+    <div class="div_listar" id="lista"></div>
   
-  <div id="modal" class="modal">
-    <div class="modal-content">
-      <span id="closeModal" class="close">&times;</span>
-      <form id="personagemForm">
-        <input type="hidden" id="id">
-        <label>Nome: <input type="text" id="nome" required></label><br>
-        <label>Idade: <input type="number" id="idade" required></label><br>
-        <label>Profissão: <input type="text" id="profissao" required></label><br>
-        <label>Imagem: <input type="text" id="imagem" required></label><br>
-        <label>Descrição: <textarea id="descricao" required></textarea></label><br>
-        <label>Casável: <input type="checkbox" id="casavel"></label><br>
-        <button type="submit">Salvar</button>
-      </form>
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <span id="closeModal" class="close">&times;</span>
+        <form id="personagemForm">
+          <input type="hidden" id="id">
+          <label>Nome: <input type="text" id="nome" required></label><br>
+          <label>Idade: <input type="number" id="idade" required></label><br>
+          <label>Profissão: <input type="text" id="profissao" required></label><br>
+          <label>Imagem: <input type="text" id="imagem" required></label><br>
+          <label>Descrição: <textarea id="descricao" required></textarea></label><br>
+          <label>Casável: <input type="checkbox" id="casavel"></label><br>
+          <button type="submit">Salvar</button>
+        </form>
+      </div>
     </div>
-  </div>
 
+  </main>
   <script src="script.js"></script>
 </body>
 </html>

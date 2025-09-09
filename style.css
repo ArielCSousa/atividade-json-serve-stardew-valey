@@ -7,11 +7,29 @@
 body, main, header, footer {
     margin: 0;
     padding: 0;
-    background-color: var(--branco-off);
 }
 
 * {
     color: var(--cinza-pedra);
+}
+
+main {
+    background-image: url(./imagens/fundo.png);
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center;
+    background-attachment: fixed;
+
+    width: 100%;
+}
+
+.div_listar{
+     display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    padding-inline: 16%;
+    justify-content: space-between;
+    padding-top: 3rem;
 }
 
 /* 
@@ -23,13 +41,8 @@ body, main, header, footer {
 
 :root {
     
-    --verde-pastel: #a3c2af;     /* 🌿 Verde Pastel — fundos de cards, detalhes de hover, botões secundários */
-    --marrom-claro: #C8A77D;     /* 🌰 Marrom Claro — bordas, sombras, detalhes sutis em cards */
-    --cinza-pedra: #181717;      /* 🖤 Cinza Pedra — textos, títulos principais, ícones e botões de ação */
-    
-    /* Cores de apoio (opcional) */
-    --branco-off: #F9F9F9;       /* ⚪ Branco Off — fundos de página e áreas de texto */
-    --vermelho-fechado: #B33A3A; /* 🔴 Vermelho Fechado — alertas, erros, exclusão */
+    --cinza-pedra: #181717;      
+    --branco-off: #F9F9F9;        
 }
 
 
@@ -43,12 +56,55 @@ body, main, header, footer {
     align-items: center;
     justify-content: center;
     flex-wrap: wrap;
+    flex-direction: column;
+    padding: 16px;
 }
+
 
 .titulo-header{
     font-family: 'Press Start 2P', cursive;
-    font-weight: 900;
+    font-weight: 700;
     font-size: 48px;
+
+    color: #f7fb01e6;
+    text-shadow: 
+        /* -3px -3px 0 #4a3900,   */
+         3px -3px 0 #4a3900,
+        /* -3px  3px 0 #4a3900, */
+         3px  3px 0 #4a3900;
+}
+
+header label{
+    font-family: 'Courier New', Courier, monospace;
+    padding: 8px;
+    font-size: 22px;
+    font-weight: 900;
+    color: var(--cinza-pedra);
+    text-shadow: 1px  1px 0 #1817175e ;
+}
+
+header input{
+    cursor: pointer;
+    height: 16px;
+    width: 16px;
+    border:#9f622e;
+}
+
+header button{
+    background-color: #fbd501f4;
+    padding: 8px;
+    border-radius: 8px;
+    border-color: #8a450053;
+    color: var(--cinza-pedra);
+    font-family: 'Jersey 10', sans-serif;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+header button:hover{
+    background-color: #f7fb01e6;
+    transition: 0.3s;
+    transform: scale(1.05);
 }
 
 /* 
@@ -58,13 +114,16 @@ body, main, header, footer {
 */
 
 .card-personagem{
-    border: 2px solid #333;
+    border: 8px solid #a95823;
+    border-radius: 8px;
+
     padding: 15px;
     margin: 10px 0;
-    border-radius: 8px;
-    background-color: var(--verde-pastel);
+    background-color: #ffa52e9f;
+
     width: 200px;
     text-align: center;
+
 }
 
 .card-personagem img {
@@ -86,6 +145,23 @@ body, main, header, footer {
     font-size: 18px;
 }
 
+.card-personagem button {
+    background-color: #9f622e;
+    padding: 8px;
+    border-radius: 8px;
+    border-color: #8a450053;
+    color: var(--cinza-pedra);
+    font-family: 'Jersey 10', sans-serif;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.card-personagem button:hover{
+    background-color: #cb8343;
+    transition: 0.3s;
+    transform: scale(1.05);
+}
+
 
 /* 
 * ==================================================
@@ -102,10 +178,53 @@ body, main, header, footer {
 }
   
 .modal-content {
-    background: var(--azul-pastel);
-    padding: 20px;
-    border-radius: 5px;
-    width: 300px;
+    background-image: url(./imagens/piso-madeira.png);
+    padding: 40px;
+    border-radius: 8px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 22px;
+    font-weight: 900;
+    color: var(--cinza-pedra);
+}
+
+.modal-content form input{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 900;
+    border-radius: 8px;
+    border: none;
+    padding: 4px;
+    margin: 4px;
+}
+
+#casavel{
+    height: 16px;
+    width: 16px;
+    cursor: pointer;
+}
+
+.modal-content button {
+    background-color: #fbd501f4;
+    padding: 8px;
+    padding-inline: 16px;
+    border-radius: 8px;
+    border-color: #8a450053;
+    color: var(--cinza-pedra);
+    font-family: 'Jersey 10', sans-serif;
+    font-size: 18px;
+    cursor: pointer;
+    margin-left: 35%;
+    margin-top: 8px;
+}
+
+.modal-content button:hover{
+    background-color: #fba801f4;
+    transition: 0.3s;
+    transform: scale(1.05);
 }
   
 .close {
@@ -115,3 +234,5 @@ body, main, header, footer {
     font-size: 20px;
     cursor: pointer;
 }
+
+
